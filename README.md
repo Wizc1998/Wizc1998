@@ -49,9 +49,14 @@ Each featured repository is runnable, tested in CI, documented as a system—not
 
 ## Earlier foundations
 
-My older repositories include distributed data processing with PySpark, frequent-itemset mining with the SON algorithm, information retrieval, systems programming, and network applications. They show the technical path that led to the production-focused portfolio above.
+| Repository | Foundation |
+|---|---|
+| **[Information Retrieval Systems Portfolio](https://github.com/Wizc1998/usc-csci-572)** | crawling, Hadoop inverted indexes, Solr/Lucene, PageRank, Express, and React |
+| **[Distributed Yelp Analytics](https://github.com/Wizc1998/Big-Data-Management-with-Pyspark-RDD)** | PySpark RDD transformations, partitioning, joins, deterministic aggregation, tests and CI |
+| **[SON Frequent Itemset Mining](https://github.com/Wizc1998/realization-of-SON-Algorithm-using-the-Spark-Framework)** | from-scratch Apriori candidate generation and distributed two-pass support counting |
+
+Additional repositories preserve earlier C++, x86-64 assembly, and socket-programming work. Together they show the technical path that led to the production-focused portfolio above.
 
 ---
 
 I am interested in **Analytics Engineer, BI Engineer, Data Engineer, and product-oriented Data Analyst** opportunities where strong data modeling and business judgment matter equally.
-
